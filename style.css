@@ -1,0 +1,401 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #fff;
+    color: #181818;
+}
+
+header {
+    background: #101010;
+    padding: 18px 8%;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo, footer h2 {
+    color: white;
+    font-size: 27px;
+}
+
+.logo span, footer span {
+    color: #ff5722;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.nav-links a:hover {
+    color: #ff5722;
+}
+
+.nav-btn, .primary-btn {
+    background: #ff5722;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 5px;
+    text-decoration: none;
+    display: inline-block;
+    border: none;
+}
+
+.menu-btn {
+    display: none;
+    background: none;
+    color: white;
+    border: none;
+    font-size: 26px;
+}
+
+.hero {
+    min-height: 570px;
+    display: flex;
+    align-items: center;
+    padding: 70px 10%;
+    color: white;
+    background: linear-gradient(90deg,
+        rgba(0,0,0,.9), rgba(0,0,0,.25)),
+        url('https://images.unsplash.com/photo-1558981806-ec527fa84c39?w=1600')
+        center/cover;
+}
+
+.hero-content {
+    max-width: 550px;
+}
+
+.tagline {
+    color: #ff5722;
+    font-weight: 700;
+    letter-spacing: 2px;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 6vw, 68px);
+    line-height: 1.15;
+    margin-bottom: 20px;
+}
+
+.hero-content > p:not(.tagline) {
+    color: #ddd;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.features {
+    background: #ff5722;
+    color: white;
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    padding: 30px 5%;
+}
+
+.features h3 {
+    font-size: 25px;
+}
+
+.features p {
+    font-size: 13px;
+}
+
+.bikes-section {
+    padding: 85px 8%;
+}
+
+.section-heading {
+    text-align: center;
+}
+
+.section-heading h2, .about h2 {
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+.section-heading > p:last-child {
+    color: #777;
+}
+
+.filters {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin: 35px 0;
+    flex-wrap: wrap;
+}
+
+.filter {
+    padding: 10px 23px;
+    border: 1px solid #ddd;
+    background: white;
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+.filter.active, .filter:hover {
+    background: #ff5722;
+    color: white;
+    border-color: #ff5722;
+}
+
+.bike-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.bike-card {
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 25px rgba(0,0,0,.08);
+    transition: .3s;
+}
+
+.bike-card:hover {
+    transform: translateY(-8px);
+}
+
+.bike-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.bike-info {
+    padding: 23px;
+}
+
+.category {
+    color: #ff5722;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.bike-info h3 {
+    margin: 10px 0;
+    font-size: 21px;
+}
+
+.bike-info p {
+    color: #777;
+    font-size: 13px;
+    margin-bottom: 18px;
+}
+
+.price {
+    font-size: 23px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.price small {
+    font-size: 13px;
+    color: #777;
+    font-weight: 400;
+}
+
+.bike-info button, .submit-btn {
+    background: #ff5722;
+    color: white;
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.about {
+    padding: 75px 10%;
+    background: #f7f7f7;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.about > div {
+    flex: 1;
+}
+
+.about p {
+    color: #666;
+    line-height: 1.9;
+}
+
+.about-points p {
+    padding: 8px 0;
+}
+
+.contact {
+    background: #151515;
+    color: white;
+    text-align: center;
+    padding: 75px 20px;
+}
+
+.contact h2 {
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.contact p {
+    color: #bbb;
+    margin-bottom: 25px;
+}
+
+footer {
+    background: #080808;
+    color: #aaa;
+    text-align: center;
+    padding: 30px;
+}
+
+footer p {
+    font-size: 12px;
+    margin-top: 10px;
+}
+
+/* Booking Modal */
+
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,.75);
+    z-index: 200;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+}
+
+.modal-content {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    width: 100%;
+    max-width: 430px;
+    max-height: 90vh;
+    overflow-y: auto;
+    position: relative;
+}
+
+.modal-content h2 {
+    margin-bottom: 20px;
+}
+
+.modal-content label {
+    display: block;
+    margin: 12px 0 5px;
+    font-size: 13px;
+}
+
+.modal-content input {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.modal-content h3 {
+    margin: 20px 0;
+    color: #ff5722;
+}
+
+.close {
+    position: absolute;
+    right: 20px;
+    top: 12px;
+    font-size: 28px;
+    border: none;
+    background: none;
+    cursor: pointer;
+}
+
+@media(max-width: 850px) {
+    .bike-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+@media(max-width: 600px) {
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 65px;
+        left: 0;
+        width: 100%;
+        background: #101010;
+        flex-direction: column;
+        padding: 25px;
+    }
+
+    .nav-links.show {
+        display: flex;
+    }
+
+    .nav-btn {
+        display: none;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .hero {
+        min-height: 480px;
+        padding: 50px 7%;
+    }
+
+    .features {
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+
+    .features h3 {
+        font-size: 20px;
+    }
+
+    .bike-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .bikes-section {
+        padding: 60px 6%;
+    }
+
+    .section-heading h2 {
+        font-size: 28px;
+    }
+
+    .contact h2 {
+        font-size: 26px;
+    }
+}
